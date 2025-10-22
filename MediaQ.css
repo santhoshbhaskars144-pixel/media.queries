@@ -1,0 +1,159 @@
+/* ---------- GLOBAL STYLES ---------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background-color: #fdf6ec;
+  color: #333;
+}
+
+/* ---------- FLEX UTILITIES ---------- */
+.flex {
+  display: flex;
+  align-items: center;
+}
+
+.space-between {
+  justify-content: space-between;
+}
+
+.space-evenly {
+  justify-content: space-evenly;
+}
+
+/* ---------- NAVIGATION BAR ---------- */
+nav {
+  background-color: #ffb703;
+  padding: 10px 40px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+nav img {
+  height: 50px;
+}
+
+#cart img {
+  height: 30px;
+  margin-right: 10px;
+}
+
+#cart p {
+  font-weight: 600;
+  color: #fff;
+}
+
+/* ---------- HEADER SECTION ---------- */
+header {
+  background: url('./assets/kw-background.png') center/cover no-repeat;
+  height: 300px;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.header-text {
+  flex-direction: column;
+  text-align: center;
+  background: rgba(0, 0, 0, 0.3);
+  padding: 20px 40px;
+  border-radius: 20px;
+}
+
+header h1 {
+  font-size: 3rem;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+header h5 {
+  font-weight: 500;
+  font-size: 1.2rem;
+  margin-top: 10px;
+  color: #ffb703;
+}
+
+/* ---------- SECTIONS ---------- */
+.section-container {
+  flex-direction: column;
+  padding: 40px 60px;
+}
+
+.section {
+  margin-bottom: 60px;
+}
+
+.section h2 {
+  font-size: 2rem;
+  margin-bottom: 30px;
+  color: #fb8500;
+}
+
+.container {
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+/* ---------- PRODUCT CARDS ---------- */
+.container > div {
+  background-color: #fff;
+  border-radius: 16px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  width: 220px;
+  padding: 15px;
+  transition: transform 0.3s ease;
+}
+
+.container > div:hover {
+  transform: translateY(-6px);
+}
+
+.books,
+.games,
+.crafts {
+  width: 100%;
+  height: 200px;
+  object-fit: contain;
+}
+
+h3 {
+  margin-top: 10px;
+  font-size: 1.1rem;
+  color: #333;
+}
+
+h4 {
+  font-size: 0.9rem;
+  color: #666;
+  margin-bottom: 10px;
+}
+
+/* ---------- BUY SECTION ---------- */
+.buy {
+  align-items: center;
+  margin-top: 10px;
+}
+
+.buy p {
+  font-weight: bold;
+  color: #219ebc;
+}
+
+.button {
+  background-color: #fb8500;
+  color: white;
+  border-radius: 12px;
+  padding: 6px 10px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.button:hover {
+  background-color: #ffb
+}
